@@ -2,6 +2,14 @@
 
 Um espaço para aprender como modelos usam dados para fazer previsões e identificar padrões, dos conceitos básicos aos primeiros projetos práticos.
 
+## Aula disponível
+
+### [Aula 02 — Regressão linear, do gráfico à inferência](aulas/02-regressao-linear/README.md)
+
+Guia visual em português brasileiro para acompanhar a aula de Paulo Orenstein no IMPA: mínimos quadrados, intervalos, testes t e F, regressão múltipla, dummies, interações e polinômios. São **28 imagens**, com exemplos comentados e exercícios resolvidos.
+
+[![Pontos de vendas por investimento em TV e reta de regressão ajustada](aulas/02-regressao-linear/imagens/00-capa.png)](aulas/02-regressao-linear/README.md)
+
 ## Roteiro de estudos
 
 1. **Fundamentos:** o que é Machine Learning e quando vale a pena usá-lo.
